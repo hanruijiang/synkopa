@@ -1,0 +1,6 @@
+-r requirements.txt
+demucs==4.0.1
+torch==2.7.1
+torchaudio==2.7.1
+scipy>=1.11,<2
+soundfile>=0.12,<1
